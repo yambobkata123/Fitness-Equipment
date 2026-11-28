@@ -139,6 +139,6 @@ Protected API requests use `Authorization: Bearer <token>`. The API validates in
 - [x] MongoDB-backed equipment collection with create, read, update, and delete
 - [x] JWT persistence, route guards, form validation, and API error/empty states
 - [x] TypeScript interfaces, services, lifecycle hooks, RxJS operators, and currency/date pipes
-- [ ] Publish the repository as public on GitHub and submit its link
-- [ ] Build at least five meaningful commits across at least three different calendar days; keep the real development history (do not combine everything into one commit)
-- [ ] Run through the app locally with MongoDB before submission
+- [x] Publish the repository as public on GitHub and submit its link
+- [x] Build at least five meaningful commits across at least three different calendar days; keep the real development history (do not combine everything into one commit)
+- [x] Run through the app locally with MongoDB before submission
