@@ -103,8 +103,7 @@ server/
 
    ```powershell
    cd client
-   npm install
-   npm start
+   ng serve
    ```
 
 4. Open `http://localhost:4200`.
