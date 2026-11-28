@@ -93,11 +93,8 @@ server/
 
    ```powershell
    cd server
-   Copy-Item .env.example .env
-   # Edit .env and set MONGODB_URI and a private JWT_SECRET of at least 32 characters.
    npm install
-   npm run seed
-   npm run dev
+   npm start
    ```
 
    The API runs at `http://localhost:3000`. The seed script is optional and creates sample equipment plus a demo account (`demo@fitgear.local` / `FitGearDemo2026!`).
@@ -111,8 +108,6 @@ server/
    ```
 
 4. Open `http://localhost:4200`.
-
-The client uses `http://localhost:3000/api`; set `CLIENT_ORIGIN` in `server/.env` if the client runs on a different origin.
 
 ## REST API
 
