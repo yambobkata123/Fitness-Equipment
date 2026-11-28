@@ -48,9 +48,9 @@ FitGear helps people find affordable fitness equipment and gives unused gear a s
 
 **Equipment listing**
 - `_id`, `name`, `description`, `brand`
-- `category` (`Cardio`, `Strength`, `Free Weights`, `Accessories`, `Recovery`)
+- `category` (`Cardio`, `Strength`, `Free Weights`, `Accessories`, `Recovery`, `Apparel`)
 - `condition` (`New`, `Like new`, `Good`, `Fair`)
-- `price`, `imageUrl`, `location`
+- `price`, optional `discountPrice` (must be lower than `price`), `imageUrl`, `location`
 - `owner` (reference to the user who created the listing)
 - `createdAt`, `updatedAt`
 
